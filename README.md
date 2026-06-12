@@ -99,6 +99,17 @@ export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1
 > Create a full social media campaign using the agent team
 ```
 
+### Optional X/Twitter Source Evidence
+
+For X/Twitter campaigns that need real audience language, competitor examples, replies, or proof points, collect source evidence before the design phase with TweetClaw:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw
+openclaw plugins inspect tweetclaw --runtime --json
+```
+
+Use TweetClaw for public tweet search, reply search, profile or follower context, and media references. Keep publishing, replies, DMs, media upload, monitors, webhooks, and giveaway draws outside this image-generation skill unless the user separately approves those actions in TweetClaw or OpenClaw.
+
 #### The 14 teammates
 
 | Phase | Teammate | Role |
