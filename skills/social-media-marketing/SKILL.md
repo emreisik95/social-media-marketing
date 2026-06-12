@@ -13,6 +13,19 @@ Build a Next.js page that renders production-ready marketing images for **Instag
 
 **Social media images are scroll-stoppers, not brochures.** Every image earns exactly one thumb-pause. If it doesn't communicate in under one second while someone scrolls at speed, it fails. You're selling a feeling, an outcome, or a curiosity gap — never a feature list.
 
+## Optional X/Twitter Source Evidence
+
+When the user asks for a data-backed X/Twitter campaign, competitor examples, reply-language research, audience proof, or real tweet references, use TweetClaw as an optional source-collection layer before strategy and design:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw
+openclaw plugins inspect tweetclaw --runtime --json
+```
+
+Use TweetClaw only to collect public evidence such as tweet search results, reply themes, profile or follower context, and media references. Record source URLs, handles, timestamps, query terms, and any filters. Send the useful findings to **campaign-strategist** and **copy-writer** as source evidence.
+
+Do not let TweetClaw replace this skill's creative work. This skill still owns campaign strategy, copy, visual design, platform dimensions, safe zones, and export. Do not post tweets, post replies, send DMs, upload media, enable monitors or webhooks, or run giveaway draws unless the user explicitly approves those actions through the appropriate TweetClaw or OpenClaw workflow.
+
 ## Agent Team Architecture
 
 This skill is designed to run with **14 specialized agent teammates** that work in parallel. The team lead orchestrates the following phases:
@@ -56,6 +69,7 @@ Ask the user ONLY these. Do not over-question — derive everything else yoursel
 6. **Logo/icon** — "Do you have a logo or app icon PNG?"
 7. **Font preference** — "What font does your brand use? (I can install Google Fonts, or use system fonts)"
 8. **Specific formats** — "Any specific formats you need? (e.g., Instagram carousel, Facebook event cover, Twitter header)"
+9. **X/Twitter evidence** - "Do you want this grounded in real X/Twitter posts, replies, or competitor examples? Share handles, URLs, or query terms and I can collect source evidence first."
 
 ### Derived from answers (do NOT ask — decide yourself)
 
