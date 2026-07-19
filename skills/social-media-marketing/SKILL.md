@@ -26,7 +26,7 @@ This skill is designed to run with **14 specialized agent teammates** that work 
 - **copy-writer** — Writes all headlines, captions, CTAs
 - **font-engineer** — Discovers, installs, and configures fonts
 
-### Phase 3: Design (Parallel — all 6 designers work simultaneously)
+### Phase 3: Design (Parallel — all 7 designers work simultaneously)
 - **instagram-feed-designer** — Feed posts (1080×1080, 1080×1350)
 - **instagram-stories-designer** — Stories & Reels (1080×1920)
 - **instagram-carousel-designer** — Carousel sequences (up to 10 slides)
